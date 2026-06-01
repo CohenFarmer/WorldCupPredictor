@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# data is large + reproducible from fetch_data.py
+data/
+!data/.gitkeep
+
+# editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+worldcuppredict/
+downloaded_files/
+archive/
